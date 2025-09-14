@@ -26,4 +26,4 @@ The app also includes a **password strength indicator** and the ability to copy 
 ---
 
 ## 🚀 Live Demo
-👉 [View Demo on Vercel](https://your-vercel-link.vercel.app/)
+👉 [View Demo on Vercel](https://password-generator-omega-neon.vercel.app/)
